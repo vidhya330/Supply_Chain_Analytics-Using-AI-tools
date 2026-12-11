@@ -88,7 +88,7 @@ Business Value
 
 Project Links
 
-- Quadratic Dashboard: "View Supply Chain Analytics Dashboard" (https:/p/app.quadratichq.com/file/fd3a4f01-a0ef-4782-8e69-852a76374bea) (Sign-in may be required)
+- Quadratic Dashboard: "View Supply Chain Analytics Dashboard" (https://app.quadratichq.com/file/fd3a4f01-a0ef-4782-8e69-852a76374bea) (Sign-in may be required)
 
 - Supabase Database: "View PostgreSQL Database" (https://supabase.com/dashboard/project/qoohxpwwfrzdwbcsggyk/editor/17796?schema=public) (Project access required)   
 
