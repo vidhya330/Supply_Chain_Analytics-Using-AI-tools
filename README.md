@@ -1,7 +1,7 @@
 AtliQ Mart – Supply Chain Analytics & Automation
 
 Project Overview
-![Workflow](Screenshots/workflow.png)
+![Workflow](screenshots/workflow.png)
 
 This project focuses on automating supply chain data processing and analyzing order fulfillment performance using workflow automation, cloud database management, and business analytics tools.
 
