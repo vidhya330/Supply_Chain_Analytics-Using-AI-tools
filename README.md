@@ -1,7 +1,7 @@
 AtliQ Mart – Supply Chain Analytics & Automation
 
 Project Overview
-
+![Workflow](images/workflow.png)
 This project focuses on automating supply chain data processing and analyzing order fulfillment performance using workflow automation, cloud database management, and business analytics tools.
 
 The workflow automatically receives CSV files through Gmail, extracts the data using n8n, and loads structured records into a Supabase PostgreSQL database. The stored data is then analyzed using Quadratic to generate supply chain KPIs and customer performance insights.
